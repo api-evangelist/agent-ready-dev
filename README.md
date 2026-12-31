@@ -75,7 +75,7 @@ Everything profiled for Agent Ready is published on APIs.io rather than in this 
 ### APIs (5)
 
 - [Agent Ready MCP Server](https://apis.io/apis/agent-ready-dev/agent-ready-mcp-server/) — Hosted Model Context Protocol server at https://agent-ready.dev/api/v1/mcp (Streamable HTTP, POST only, protocol version 2025-06-18, serverInfo agent-ready…
-- [Agent Ready A2A Agent](https://apis.io/apis/agent-ready-dev/agent-ready-a2a-agent/) — Agent2Agent (A2A) surface: a signed agent card served from https://agent-ready.dev/.well-known/agent-card.json (protocolVersion 1.0, JSONRPC, version 1.0.0,…
+- [Agent Ready A2A Agent](https://apis.io/apis/agent-ready-dev/agent-ready-a2a-agent/) — Agent2Agent (A2A) surface: a signed agent card served from https://agent-ready.dev/.well-known/agent-card.json (protocolVersion 1.0 (actual endpoint…
 - [Agent Ready MCP API](https://apis.io/apis/agent-ready-dev/agent-ready-dev-mcp-api/) — The MCP API from Agent Ready — 1 operation(s) for mcp.
 - [Agent Ready NL Web API](https://apis.io/apis/agent-ready-dev/agent-ready-dev-nlweb-api/) — The NLWeb API from Agent Ready — 1 operation(s) for nlweb.
 - [Agent Ready Scans API](https://apis.io/apis/agent-ready-dev/agent-ready-dev-scans-api/) — The Scans API from Agent Ready — 3 operation(s) for scans.
@@ -97,11 +97,35 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Agent Ready Agentic Access](https://apis.io/agentic-access/agent-ready-dev/agent-ready-dev-agentic-access/)
 
-#### Overlays (1)
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [AskRequest](https://apis.io/schemas/agent-ready-dev/agent-ready-dev-ask-request/)
+- [AskResponse](https://apis.io/schemas/agent-ready-dev/agent-ready-dev-ask-response/)
+- [McpScanRequest](https://apis.io/schemas/agent-ready-dev/agent-ready-dev-mcp-scan-request/)
+- [McpScanResponse](https://apis.io/schemas/agent-ready-dev/agent-ready-dev-mcp-scan-response/)
+- [PaidScanResponse](https://apis.io/schemas/agent-ready-dev/agent-ready-dev-paid-scan-response/)
+- [Scan](https://apis.io/schemas/agent-ready-dev/agent-ready-dev-scan/)
+- [ScanListResponse](https://apis.io/schemas/agent-ready-dev/agent-ready-dev-scan-list-response/)
+- [StartScanRequest](https://apis.io/schemas/agent-ready-dev/agent-ready-dev-start-scan-request/)
+- [StartScanResponse](https://apis.io/schemas/agent-ready-dev/agent-ready-dev-start-scan-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Agent Ready Dev Context](https://apis.io/jsonld/agent-ready-dev/agent-ready-dev-context/)
+
+#### Overlays (5)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Agent Ready Mcp Api Phrasing Overlay](https://apis.io/overlays/agent-ready-dev/agent-ready-dev-mcp-api-phrasing-overlay/)
+- [Agent Ready Nlweb Api Phrasing Overlay](https://apis.io/overlays/agent-ready-dev/agent-ready-dev-nlweb-api-phrasing-overlay/)
 - [Agent Ready Openapi Overlay](https://apis.io/overlays/agent-ready-dev/agent-ready-dev-openapi-overlay/)
+- [Agent Ready Scans Api Phrasing Overlay](https://apis.io/overlays/agent-ready-dev/agent-ready-dev-scans-api-phrasing-overlay/)
+- [Agent Ready X402 Api Phrasing Overlay](https://apis.io/overlays/agent-ready-dev/agent-ready-dev-x402-api-phrasing-overlay/)
 
 #### Governance rules (1)
 
@@ -109,12 +133,13 @@ Spectral rulesets for the provider's contracts.
 
 - [Agent Ready API Rules](https://apis.io/rules/agent-ready-dev/agent-ready-dev-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Agent Ready Authentication](https://apis.io/security/agent-ready-dev/agent-ready-dev-authentication/)
 - [Agent Ready Domain Security](https://apis.io/security/agent-ready-dev/agent-ready-dev-domain-security/)
+- [Agent Ready Vulnerability Disclosure](https://apis.io/security/agent-ready-dev/agent-ready-dev-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
@@ -159,18 +184,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 69.0** — exemplar · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 79.4** — exemplar · rubric 0.46.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 90.0 |
-| Contract quality | 59.4 |
-| Contract governance | 31.8 |
-| Operational transparency | 50.0 |
-| Developer ergonomics | 83.3 |
+| Contract quality | 85.2 |
+| Contract governance | 45.5 |
+| Operational transparency | 52.4 |
+| Developer ergonomics | 83.7 |
 | Access clarity | 78.7 |
 
-**Agent readiness 73.4** — agent-native
+**Agent readiness 75.0** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -184,7 +209,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | yes |
+| Agent Skills | verified |
 | Well Known Catalog | yes |
 | Consent Identity | deployed |
 | Agent Card | conformant |
@@ -199,8 +224,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | yes |
 | Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | full |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | hosted |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
 
-**Regulatory alignment 36.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 48.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agent-ready-dev/](https://apis.io/providers/agent-ready-dev/).
 
